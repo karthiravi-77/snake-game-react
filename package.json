@@ -2,7 +2,7 @@
   "name": "snake-game",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://KI-Rvi.github.io/snake-game",
+  "homepage": "https://karthiravi-77.github.io/snake-game-react",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
